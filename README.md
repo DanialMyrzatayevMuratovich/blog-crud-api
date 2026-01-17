@@ -122,19 +122,19 @@ Method: DELETE
 blog-crud-api/
 │
 ├── models/
-│   └── Blog.js           # Mongoose схема для блога
+│   └── Blog.js           
 │
 ├── routes/
-│   └── blogRoutes.js     # API endpoints
+│   └── blogRoutes.js     
 │
 ├── public/
-│   ├── index.html        # Frontend интерфейс
-│   └── style.css         # Темно-красные стили
+│   ├── index.html        
+│   └── style.css         
 │
-├── .env                  # Переменные окружения
-├── .gitignore           # Игнорируемые файлы
-├── server.js            # Точка входа приложения
-└── package.json         # Зависимости проекта
+├── .env                  
+├── .gitignore           
+├── server.js            
+└── package.json         
 ```
 
 ## 🎨 Особенности дизайна
@@ -160,10 +160,10 @@ blog-crud-api/
 
 ## 📝 
 
-✅ CRUD операции (Create, Read, Update, Delete)
-✅ MongoDB с Mongoose
-✅ Валидация данных
-✅ Обработка ошибок
-✅ Timestamps (createdAt, updatedAt)
-✅ Фронтенд интерфейс
-✅ RESTful API endpoints
+# ✅ CRUD операции (Create, Read, Update, Delete)
+# ✅ MongoDB с Mongoose
+# ✅ Валидация данных
+# ✅ Обработка ошибок
+# ✅ Timestamps (createdAt, updatedAt)
+# ✅ Фронтенд интерфейс
+# ✅ RESTful API endpoints
